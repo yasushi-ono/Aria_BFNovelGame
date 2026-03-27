@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Aria — アソビゴコロのメガネ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <!-- タイトル画面 -->
+    <div id="title-screen">
+      <div class="title-content">
+        <button id="start-btn" class="btn-start">START</button>
+      </div>
+    </div>
+
+    <!-- ゲーム画面 -->
+    <div id="game-screen" style="display:none;">
+      <!-- 背景レイヤー（2枚でクロスフェード） -->
+      <div id="bg-layer"></div>
+      <div id="bg-layer2"></div>
+
+      <!-- キャラクターレイヤー -->
+      <div id="char-layer">
+        <img id="char-sprite" class="char-sprite" src="" alt="" style="display:none;">
+      </div>
+
+      <!-- UIオーバーレイ（結果画面等） -->
+      <div id="ui-overlay" style="display:none;"></div>
+
+      <!-- 選択肢レイヤー -->
+      <div id="choice-layer" style="display:none;"></div>
+
+      <!-- テキストボックス -->
+      <div id="textbox">
+        <div id="speaker-name" style="display:none;"></div>
+        <div id="text-content"></div>
+        <div id="click-indicator">▼</div>
+      </div>
+
+      <!-- 日付表示 -->
+      <div id="day-label" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- 縦持ち案内オーバーレイ -->
+  <div id="rotate-hint">
+    <div class="rotate-icon">📱</div>
+    <p>横向きにしてプレイしてください</p>
+  </div>
+
+  <script src="scenario.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>
